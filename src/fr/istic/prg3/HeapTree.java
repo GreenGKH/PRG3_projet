@@ -15,6 +15,7 @@ public class HeapTree extends BinaryTreeAlmostComplete implements Heap {
 	
 	public HeapTree(int value) {
 		// TODO
+		
 	}
 	
 	
@@ -30,6 +31,8 @@ public class HeapTree extends BinaryTreeAlmostComplete implements Heap {
 	
 	
 	public void addValue(int value) {
+		super.addValue(value);
+		super.getRightmostLowestNode().siftUp();
 	}
 	
 	
@@ -39,7 +42,7 @@ public class HeapTree extends BinaryTreeAlmostComplete implements Heap {
 	
 	
 	public int getMax() {
-		// TODO
+		return super.rootValue;
 	}
 	
 	
